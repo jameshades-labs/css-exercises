@@ -1,1 +1,11 @@
-/* Add CSS Styling */
+.primary {
+    background-color: hsl(0, 0%, 3%);
+    color: white;
+}
+.secondary {
+    background-color: #ffff00;
+}
+.primary, .secondary {
+    font-family: Helvetica, "Times New Roman" sans-serif;
+    font-size: 28px;
+}
